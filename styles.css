@@ -10,7 +10,7 @@
 .credentials-heading p{max-width:420px}
 .credential-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .credential-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:0 7px 32px #14382d06;text-align:center}
-.credential-card img{display:block;margin:0 auto 22px;width:min(100%,220px);height:auto}
+.credential-card img{display:block;margin:0 auto 22px;width:min(100%,96px);height:auto}
 .credential-card p{color:var(--body);margin-bottom:0;font-size:.95rem}
 .location-copy{display:block;color:var(--ink);font-weight:700}
 .contact-card p,.contact-card p a{color:var(--ink)}
@@ -18,3 +18,6 @@
 @media(max-width:870px){.credential-grid{grid-template-columns:1fr}}
 @media(max-width:1120px){.credential-grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:870px){.credential-grid{grid-template-columns:1fr}}
+
+/* Keep business branding prominent and trademark text readable. */
+.trademark-notice{flex-basis:100%;margin:0;font-size:.85rem;line-height:1.6;overflow-wrap:anywhere}
